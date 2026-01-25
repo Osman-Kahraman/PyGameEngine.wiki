@@ -3,37 +3,39 @@
 
 ```
 PyGameEngine/
-├── game_engine/                # Core game engine package
-│   ├── __pycache__/            # Python bytecode cache
-│   │
-│   ├── items/                  # Game entities & world objects
-│   │   ├── __pycache__/
-│   │   ├── character.py        # Player character logic
-│   │   ├── enemy_1.py          # Enemy behavior & AI
-│   │   ├── streetLight.py      # Environment / static objects
-│   │   ├── template.py         # Base template for new game items
-│   │   └── info.json           # Item metadata & configuration
-│   │
-│   ├── ui/                     # UI & gameplay flow layer
-│   │   ├── __pycache__/
-│   │   ├── images/             # UI-related assets
-│   │   ├── designer.py         # UI layout & scene composition
-│   │   ├── event.py            # Centralized event handling
-│   │   ├── game.py             # Core gameplay state & loop control
-│   │   ├── home.py             # Home / menu screen logic
-│   │   ├── main.py             # Engine entry point
+├── game_1/                     # Example game
+│   ├── datas/                  # Game entities & world objects
 │   │   ├── tiles.py            # Tile rendering & map logic
 │   │   └── tiles.json          # Tile definitions & level data
 │   │
-│   ├── gameMotors.py           # Engine motors (physics, update loop)
-│   └── news.txt                # Engine notes / dev logs
+│   ├── items/                  # Game entities & world objects
+│   │   ├── character.py        # Player character logic
+│   │   ├── enemy_1.py          # Enemy behavior & AI
+│   │   ├── streetLight.py      # Environment / static objects
+│   │   ├── info.py             # Item rendering
+│   │   └── info.json           # Item metadata & configuration
+│   │
+│   └── images/                 # Global game assets
 │
-├── images/                     # Global game assets
+├── game_engine/                # Core game engine package
+│   ├── items/                  # Game entities & world objects
+│   │   └── template.py         # Base template for new game items
+│   │
+│   ├── ui/                     # UI & gameplay flow layer
+│   │   ├── images/             # UI-related assets
+│   │   ├── designer.py         # UI layout & scene composition
+│   │   ├── game.py             # Core gameplay state & loop control
+│   │   ├── home.py             # Home / menu screen logic
+│   │   └── main.py             # Engine entry point
+│   │
+│   ├── package.py              # Engine motors (physics, update loop)
+│   ├── event.py                # Centralized event handling
+│   ├── game_state.py           # Global variable holder
+│   └── news.txt                # Engine notes / dev logs
 │
 ├── README.md                   # Project documentation
 ├── requirements.txt            # Python dependencies
 ├── LICENSE                     # MIT License
-└── .gitattributes
 ```
 
 # Architectural Overview
