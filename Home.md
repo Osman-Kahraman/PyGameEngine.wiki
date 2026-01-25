@@ -1,4 +1,5 @@
-![PyGameEngine-file-structure](https://github.com/user-attachments/assets/b0d658fa-43a6-4c5a-a474-1884d7483e6d)
+![PyGameEngine-file-structure](https://github.com/user-attachments/assets/fa3c278f-c93b-4d14-8970-942253d7a00b)
+
 
 ```
 PyGameEngine/
