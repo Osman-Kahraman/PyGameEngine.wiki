@@ -145,7 +145,7 @@ info.json
 
 ## Runtime Flow
 
-1. `ui/main.py` initializes the engine  
+1. `main.py` initializes the engine  
 2. Engine core starts the main loop  
 3. Events are captured and processed  
 4. Game entities update their state  
