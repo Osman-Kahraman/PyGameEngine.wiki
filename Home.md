@@ -67,7 +67,7 @@ Each layer has a clearly defined responsibility and communicates with others thr
 
 **Location:**  
 ```
-game_engine/gameMotors.py
+game_engine/core/*.py
 ```
 
 ### Responsibilities
