@@ -1,6 +1,3 @@
-![PyGameEngine-file-structure](https://github.com/user-attachments/assets/fa3c278f-c93b-4d14-8970-942253d7a00b)
-
-
 ```
 PyGameEngine/
 ├── game_1/                     # Example game
